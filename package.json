@@ -1,0 +1,28 @@
+{
+  "name": "local-llm-router",
+  "version": "1.0.0",
+  "description": "A lightweight LLM-as-a-router using small local models.",
+  "main": "dist/index.js",
+  "type": "module",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "llm",
+    "router",
+    "local",
+    "ollama",
+    "ai",
+    "zero-dependencies",
+    "fast"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
